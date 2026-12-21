@@ -3,7 +3,8 @@ name = "kedai-server"
 version = "0.3.0-B-beta"
 edition = "2021"
 description = "Kedai 后端:Rust + axum + SQLite + SSE + Agent 引擎"
-license = "MIT"
+# 协议全文见仓库根目录 LICENSE(MITNC-1.0);cargo 包元数据用 license-file 指向它
+license-file = "../LICENSE"
 
 [[bin]]
 name = "kedai-server"
