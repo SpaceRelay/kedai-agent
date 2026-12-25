@@ -57,7 +57,7 @@ const changelog: string[] = [
         <b>kedai {{ version }} Android</b>
         <span>作者:十七凌云(Sata1949)</span>
         <span>代传:TK(SpaceRelay)</span>
-        <span>遵循 MITNC-1.0 协议</span>
+        <span>遵循 MITNC-1.1 协议</span>
         <span>感谢您在百忙之中支持此软件。</span>
       </div>
     </div>
