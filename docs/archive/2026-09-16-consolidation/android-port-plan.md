@@ -539,7 +539,7 @@ bash D:\path\to\kedai-android\bin\deploy-ui.sh
 | Rust | `stable-x86_64-pc-windows-msvc`,安装前无 android target |
 | MSVC 工具链 | 已装(BuildTools 2022),构建前需 `vcvars64.bat` 注入(见 `AGENTS.md`) |
 | Node / npm | 可用;`D:\path\to\kedai\node_modules` 已含 `@tauri-apps/cli` |
-| JDK | 仅 `D:\path\to\Java\jdk-26.0.1`,**AGP 不支持 26,已另装 17** |
+| JDK | 仅 `D:\path\to\jdk-26.0.1`,**AGP 不支持 26,已另装 17** |
 | Android SDK / NDK | 安装前完全未安装 |
 | platform-tools | 已装(winget),adb 1.0.41 |
 | **磁盘** | **C: 仅剩 7.4GB(97% 占用)← 关键约束,所有内容落 D: ** |
